@@ -27,7 +27,7 @@ p { margin: 4px 0; color: #94a3b8; }
 </head>
 <body>
 <div class="card">
-<h1>Hello from my CI/CD pipeline</h1>
+<h1>Hello from my CI/CD pipeline, version two</h1>
 <p>This page was built and deployed automatically.</p>
 <div class="row">
 <span class="k">Version</span><span>__VERSION__</span>
